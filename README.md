@@ -1,7 +1,10 @@
 # Hi, I'm Taher GUERBEJ 👋
 
-Final-year **Robotics & Mechatronics** engineering student, pursuing a double degree at **SIGMA Clermont** (France) and **ENISO** (Tunisia).
-I work on **Physical AI and robot learning**: robots that learn in simulation and then run on real hardware.
+Final-year Master's student in **Robotics & Mechatronics Engineering**.
+
+Passionate about **Physical AI**, with the ambition of building intelligent robots that perceive, learn and interact with the physical world, making automation smarter, more adaptive and flexible.
+
+My work combines **artificial intelligence, robotic perception and control**, from simulation to real-world deployment.
 
 <p>
   <a href="https://taherguerbej.github.io/"><img src="assets/portfolio-button.svg" alt="Visit my portfolio: taherguerbej.github.io" height="44"></a>
