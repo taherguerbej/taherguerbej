@@ -34,7 +34,7 @@ More on the [portfolio](https://taherguerbej.github.io/).
 
 Physical AI & Embodied AI · Robot Learning · Robotic Perception · Autonomous Manipulation · Sim-to-Real
 
-My ambition is to bridge advances in artificial intelligence with real-world robotics, particularly to solve industrial automation challenges that are difficult to address using traditional robotic programming approaches.
+I am particularly interested in applying these technologies to solve industrial automation challenges that are difficult to address using traditional robotic programming approaches.
 
 ### 🛠️ Tech
 
