@@ -10,7 +10,7 @@ I work on **Physical AI and robot learning**: robots that learn in simulation an
 
 ### 🔬 Research experience
 
-**Research intern, TUM MIRMI** (Munich, 05–09/2026): a two-arm robot where one arm moves a wrist camera to find a partly hidden target and the other arm reaches it.
+**Research intern, TUM MIRMI** (Munich, 05–09/2026): a two-arm robot where one arm moves a wrist camera to find a partly hidden target and the other arm reaches it. Code and research record: [**Piper_framework**](https://github.com/taherguerbej/Piper_framework)
 - Reinforcement-learning policies (PPO) trained in NVIDIA Isaac Lab; RGB-D perception CNN trained on synthetic data with domain randomization
 - Safety control with control barrier functions for two AgileX Piper arms, validated on the real robots
 - Python and C++ interfaces (ROS 2, CAN bus, ZED X on a Jetson Orin) used to deploy a trained policy in closed loop on both arms
@@ -19,7 +19,8 @@ I work on **Physical AI and robot learning**: robots that learn in simulation an
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Assistive manipulation with visual servoing** (UR3e, project coordinator, ongoing) | Helps one-handed users open a bottle: real-time perception, first closed-loop PBVS trials on the real UR3e | Python, OpenCV, ROS 2, RealSense, MoveIt 2 |
+| [**Dual-arm active perception & reaching**](https://github.com/taherguerbej/Piper_framework) (TUM MIRMI) | Search and reach policies (RL), perception student, dual-arm operational-space controller with control barrier functions | Isaac Lab, PyTorch, ROS 2, Python, C++ |
+| [**Assistive manipulation with visual servoing**](https://github.com/mohamedalijomaaghouil/sigma-ur3e-group) (UR3e, project coordinator, ongoing) | Helps one-handed users open a bottle: real-time perception, first closed-loop PBVS trials on the real UR3e | Python, OpenCV, ROS 2, RealSense, MoveIt 2 |
 | [**Vision-guided shoe inspection**](https://github.com/taherguerbej/shoe-inspection-ur3e) (UR3e, REMAIN – Interreg Sudoe, group project) | Hand-eye calibration, depth-based localization, collision-free inspection viewpoints, U-Net + CNN defect detection; built in Gazebo, then run on the real robot | ROS 2, MoveIt 2, Gazebo, PyTorch |
 | [**TurtleBot3 RL obstacle avoidance**](https://github.com/taherguerbej/turtlebot3-rl-obstacle-avoidance) | Gymnasium interface for a TurtleBot3 in ROS 2/Gazebo; DQN, A2C, REINFORCE and Double DQN compared | Python, Gymnasium, ROS 2 |
 | [**Mobile robot boundary & safety**](https://github.com/taherguerbej/mobile-robot-boundary-safety) | SLAM map, recorded boundary, hole detection and LiDAR-based safety supervision | ROS 2, Gazebo, SLAM |
