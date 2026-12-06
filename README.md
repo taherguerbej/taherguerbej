@@ -4,8 +4,8 @@ Final-year **Robotics & Mechatronics** engineering student, pursuing a double de
 I work on **Physical AI and robot learning**: robots that learn in simulation and then run on real hardware.
 
 <p>
-  <a href="https://taherguerbej.github.io/"><img src="assets/portfolio-button.svg" alt="Visit my portfolio: taherguerbej.github.io" height="64"></a>
-  <a href="https://www.linkedin.com/in/mohamed-taher-guerbej"><img src="assets/linkedin-button.svg" alt="Connect on LinkedIn" height="64"></a>
+  <a href="https://taherguerbej.github.io/"><img src="assets/portfolio-button.svg" alt="Visit my portfolio: taherguerbej.github.io" height="44"></a>
+  <a href="https://www.linkedin.com/in/mohamed-taher-guerbej"><img src="assets/linkedin-button.svg" alt="Connect on LinkedIn" height="44"></a>
 </p>
 
 ### 🔬 Research experience
