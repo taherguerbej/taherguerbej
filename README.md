@@ -4,8 +4,8 @@ Final-year **Robotics & Mechatronics** engineering student, pursuing a double de
 I work on **Physical AI and robot learning**: robots that learn in simulation and then run on real hardware.
 
 <p>
-  <a href="https://taherguerbej.github.io/"><img src="https://img.shields.io/badge/Visit%20my%20portfolio-taherguerbej.github.io-106C80?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit my portfolio"></a>
-  <a href="https://www.linkedin.com/in/mohamed-taher-guerbej"><img src="https://img.shields.io/badge/LinkedIn-Taher%20Guerbej-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://taherguerbej.github.io/"><img src="assets/portfolio-button.svg" alt="Visit my portfolio: taherguerbej.github.io" height="64"></a>
+  <a href="https://www.linkedin.com/in/mohamed-taher-guerbej"><img src="assets/linkedin-button.svg" alt="Connect on LinkedIn" height="64"></a>
 </p>
 
 ### 🔬 Research experience
@@ -29,7 +29,9 @@ More on the [portfolio](https://taherguerbej.github.io/).
 
 ### 🎯 Interests
 
-Physical AI & embodied AI · robot learning (reinforcement and imitation learning) · robotic perception · manipulation · sim-to-real
+Physical AI & Embodied AI · Robot Learning · Robotic Perception · Autonomous Manipulation · Sim-to-Real
+
+My ambition is to bridge advances in artificial intelligence with real-world robotics, particularly to solve industrial automation challenges that are difficult to address using traditional robotic programming approaches.
 
 ### 🛠️ Tech
 
