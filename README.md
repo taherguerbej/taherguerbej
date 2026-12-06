@@ -23,7 +23,7 @@ I work on **Physical AI and robot learning**: robots that learn in simulation an
 | [**Assistive manipulation with visual servoing**](https://github.com/mohamedalijomaaghouil/sigma-ur3e-group) (UR3e, project coordinator, ongoing) | Helps one-handed users open a bottle: real-time perception, first closed-loop PBVS trials on the real UR3e | Python, OpenCV, ROS 2, RealSense, MoveIt 2 |
 | [**Vision-guided shoe inspection**](https://github.com/taherguerbej/shoe-inspection-ur3e) (UR3e, REMAIN – Interreg Sudoe, group project) | Hand-eye calibration, depth-based localization, collision-free inspection viewpoints, U-Net + CNN defect detection; built in Gazebo, then run on the real robot | ROS 2, MoveIt 2, Gazebo, PyTorch |
 | [**TurtleBot3 RL obstacle avoidance**](https://github.com/taherguerbej/turtlebot3-rl-obstacle-avoidance) | Gymnasium interface for a TurtleBot3 in ROS 2/Gazebo; DQN, A2C, REINFORCE and Double DQN compared | Python, Gymnasium, ROS 2 |
-| [**Mobile robot boundary & safety**](https://github.com/taherguerbej/mobile-robot-boundary-safety) | SLAM map, recorded boundary, hole detection and LiDAR-based safety supervision | ROS 2, Gazebo, SLAM |
+| [**PFR project: boundary hole detection & safety control**](https://github.com/taherguerbej/mobile-robot-boundary-safety) (SIGMA Clermont, two-person project) | A mobile robot patrols a bounded area and stops before holes: SLAM map, recorded boundary turned into a patrol path, LiDAR-based safety supervisor | ROS 2, Gazebo, SLAM |
 
 More on the [portfolio](https://taherguerbej.github.io/).
 
