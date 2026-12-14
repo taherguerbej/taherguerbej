@@ -32,7 +32,7 @@ More on the [portfolio](https://taherguerbej.github.io/).
 
 ### 🎯 Interests
 
-Physical AI & Embodied AI · Robot Learning · Robotic Perception · Autonomous Manipulation · Sim-to-Real
+Physical AI · Robot Learning · Robotic Perception · Autonomous Manipulation · Sim-to-Real
 
 I am particularly interested in applying these technologies to solve industrial automation challenges that are difficult to address using traditional robotic programming approaches.
 
